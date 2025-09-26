@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      background-color: black;
+      margin: 0;
+      padding: 0;
+    }
+    .left {
+      display: flex;
+      flex-direction: column;
+      width: 200px;
+      background-color: black;
+      height: 800px;
+      color: white;
+      position: fixed;
+    }
+    .logo {
+      width: 100px;
+    }
+    .inst {
+      display: flex;
+      align-items: center;
+    }
+    .left-box {
+      width: 50px;
+      padding: 10px;
+    }
+    .inst:hover {
+      opacity: 0.6;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(6, 1fr);
+      width: 1000px;
+      height: 700px;
+      padding-left: 300px;
+    }
+    .container img {
+      width: 350px;
+    }
+    .reels1 {
+      grid-column: 1/2;
+      grid-row: 1/2;
+    }
+    .reels2 {
+      grid-column: 2/3;
+      grid-row: 1/2;
+    }
+    .reels111 {
+      grid-column: 3/4;
+      grid-row: 1/3;
+    }
+    .reels3 {
+      grid-column: 1/2;
+      grid-row: 2/3;
+    }
+    .reels4 {
+      grid-column: 2/3;
+      grid-row: 2/3;
+    }
+    .reels222 {
+      grid-column: 1/2;
+      grid-row: 3/5;
+    }
+    .reels5 {
+      grid-column: 2/3;
+      grid-row: 3/4;
+    }
+    .reels6 {
+      grid-column: 3/4;
+      grid-row: 3/4;
+    }
+    .reels7 {
+      grid-column: 2/3;
+      grid-row: 4/5;
+    }
+    .reels8 {
+      grid-column: 3/4;
+      grid-row: 4/5;
+    }
+    .reels1:hover {
+      opacity: 0.5;
+    }
+    .reels2:hover {
+      opacity: 0.5;
+    }
+    .reels3:hover {
+      opacity: 0.5;
+    }
+    .reels4:hover {
+      opacity: 0.5;
+    }
+    .reels5:hover {
+      opacity: 0.5;
+    }
+    .reels6:hover {
+      opacity: 0.5;
+    }
+    .reels7:hover {
+      opacity: 0.5;
+    }
+    .reels8:hover {
+      opacity: 0.5;
+    }
+    .reels111:hover {
+      opacity: 0.5;
+    }
+    .reels222:hover {
+      opacity: 0.5;
+    }
+    @media (max-width: 500px) {
+      .container {
+        width: 100vw;
+        padding-left: 0;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(10, 1fr);
+        gap: 5px;
+      }
+      .left {
+        flex-direction: row;
+        width: 100vw;
+        height: 60px;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        z-index: 100;
+        background: rgba(0, 0, 0, 0.95);
+      }
+      .logo {
+        display: none;
+      }
+      .inst span {
+        display: none;
+      }
+      .left-box {
+        width: 24px;
+        padding: 2px;
+      }
+      body {
+        padding-bottom: 60px;
+      }
+    }
+  </style>
+  <body>
+    <div class="left">
+      <img class="logo" src="instagram .png" />
+      <div class="inst">
+        <img class="left-box" src="home.png" /> <span>Главная</span>
+      </div>
+      <div class="inst">
+        <img class="left-box" src="search.png" /> <span>Пойсковой запрос</span>
+      </div>
+      <div class="inst">
+        <img class="left-box" src="interesnoe.png" /> <span>Интересное</span>
+      </div>
+      <div class="inst">
+        <img class="left-box" src="reels.png" /> <span>Reels</span>
+      </div>
+      <div class="inst">
+        <img class="left-box" src="message.png" /> <span>Сообщения</span>
+      </div>
+      <div class="inst">
+        <img class="left-box" src="like.png" /> <span>Уведомления</span>
+      </div>
+      <div class="inst">
+        <img class="left-box" src="plus.png" /> <span>Создать</span>
+      </div>
+      <div class="inst">
+        <img class="left-box" src="profile.png" /> <span>Профиль</span>
+      </div>
+    </div>
+    <div class="container">
+      <img class="reels1" src="reels1.png" />
+      <img class="reels2" src="reels2.png" />
+      <img class="reels3" src="reels3.png" />
+      <img class="reels4" src="reels4.png" />
+      <img class="reels5" src="reels5.png" />
+      <img class="reels6" src="reels6.png" />
+      <img class="reels7" src="reels7.png" />
+      <img class="reels8" src="reels8.png" />
+      <img class="reels111" src="reels111.png" />
+      <img class="reels222" src="reels222.png" />
+    </div>
+  </body>
+</html>
